@@ -1,0 +1,221 @@
+;Algiers métro, RER, tram et téléphériques:al
+#
+# Metro
+:M1:#23DE78
+Place des Martyrs
+Ali Boumendjel
+Tafourah - Grande Poste
+Khelifa Boukhalfa
+1er Mai
+Aïssat Idir
+Hamma
+Jardin d'Essai
+Les Fusillés (M):fusillesruisseau;Ruisseau:fusillesruisseau;Oued Kniss
+Cité Amirouche
+Cité Mer et Soleil
+Haï El Badr=Les Ateliers
+Bachdjarah - Tennis
+Bachdjarah
+El Harrach Gare
+El Harrach Centre
+# Hacen Badi
+# Pôle Universitaire
+# Beaulieu
+# Oued Smar
+# Université Houari Boumédiène
+# Rabi Tahar
+# Smaïl Yefsah
+# Centre des Affaires
+# Houari Boumédiène Airport
+!Les Ateliers
+Gué de Constantine
+Aïn Naâdja
+# Mohamed Boudiaf
+# Aïn Naâdja Gare
+# Parc urbain
+# Mohamed Belarbi
+# Jardin
+# Cité 2004
+#
+# Tram
+:T1:#FF0000
+Ruisseau:fusillesruisseau;Les Fusillés (M)
+Les Fusillés
+Tripoli-Thaalibia
+Tripoli-Mosquée
+Tripoli-Hamadeche
+Tripoli-Makaria
+Caroubier
+La Glacière
+Pont El Harrach
+Bellevue
+Bekri Bouguerra
+Cinq Maisons
+Foire d'Alger
+Les Pins
+Tamaris
+Cité Mokhtar Zerhouni
+Cité Rabia Tahar
+Université de Bab Ezzouar
+Cité 5 juillet
+Bab Ezzouar - Le Pont
+Cité Universitaire
+Cité 8 Mai 1945
+Cité Clair Matin
+Bordj El Kiffan - Lycée
+Borfj El Kiffan - Centre
+Bordj El Kiffan - Polyclinique
+Mouhous
+Mimouni Hamoud
+Ben Merabet
+Ben Redouane
+Ben Mered
+Sidi Dris
+Benzergua
+Café Chergui
+Faculté Biomédicale
+Cité Diplomatique
+Dergana Centre
+#
+# RER
+:Algiers-El Affroun:#00C737
+Alger
+Gué de Constantine
+Aïn Naâdja
+Baba Ali
+Birtouta
+Boufarik
+Ben Mered
+Blida
+Chiffa
+Mouzaia
+El Affroun
+:Algiers-Thénia:#20C737
+Alger
+Agha
+Les Ateliers
+Hussein Dey
+Caroubier
+El Harrach Gare
+Oued Smar
+Bab Ezzouar
+Dar El Beïda
+Rouïba
+Rouïba ZI
+Réghaïa ZI
+Réghaïa
+Boudouaou
+Corso
+Boumerdès
+Tidjelabine
+Thénia
+:Agha-Zéralda:#40C737
+Agha
+Les Ateliers
+Hussein Dey
+Caroubier
+El Harrach Gare
+Gué de Constantine
+Aïn Naâdja
+Baba Ali
+Birtouta
+Tessala El Merdja
+Sidi Abdellah
+Université
+Zéralda
+:Agha/Thénia-Oued Aïssi:#60C737
+Agha
+El Harrach Gare
+Dar El Beïda
+Rouïba
+Réghaïa
+Boumerdès
+Thénia
+Si Mustapha
+Isser
+Bordj Menaïel
+Naciria
+Tadmaït
+Draâ Ben Khedda
+Boukhalfa
+Tizi Ouzou
+Kef Naâdja
+Oued Aïssi - Université
+Oued Aïssi
+:Agha-Houari Boumédiène Airport:#80C737
+Agha
+El Harrach Gare
+Bab Ezzouar
+Houari Boumédiène Airport
+:Thénia-El Affroun:#A0C737
+Thénia
+Tidjelabine
+Boumerdès
+Corso
+Boudouaou
+Réghaïa
+Réghaïa ZI
+Rouïba ZI
+Rouïba
+Dar El Beïda
+Bab Ezzouar
+Oued Smar
+Gué de Constantine
+Aïn Naâdja
+Baba Ali
+Birtouta
+Boufarik
+Ben Mered
+Blida
+Chiffa
+Mouzaia
+El Affroun
+:Thénia-Zéralda:#C0C737
+Thénia
+Tidjelabine
+Boumerdès
+Corso
+Boudouaou
+Réghaïa
+Réghaïa ZI
+Rouïba ZI
+Rouïba
+Dar El Beïda
+Bab Ezzouar
+Oued Smar
+Gué de Constantine
+Aïn Naâdja
+Baba Ali
+Birtouta
+Tessala El Merdja
+Sidi Abdellah
+Université
+Zéralda
+#
+# Téléphériques
+:Téléphérique Notre Dame d'Afrique:#808080
+Bab El Oued (1)
+Basilique Notre Dame d'Afrique
+:Téléphérique Bab El Oued - Z'ghara:#808080
+Bab El Oued (2)
+Village Céleste
+Z'ghara
+:Téléphérique Oued Koriche - Bouzaréah:#808080
+Oued Koriche
+Frais Vallon
+Bouzaréah
+:Téléphérique de la Concorde Civil:#808080
+Village Africain
+Parc Zoologique (1)
+:Téléphérique du Cirque des Fauves:#808080
+Parc de Loisirs
+Parc Zoologique (2)
+:Téléphérique El Madania:#808080
+Sadi M'hamed
+El Madania
+:Téléphérique du Mémorial:#808080
+Jardin d'Essai
+Maqam Chahid
+:Téléphérique du Palais de la Culture:#808080
+Oued Kniss:fusillesruisseau;Les Fusillés (M)
+Palais de la Culture
